@@ -1,4 +1,4 @@
-# homebrew-voicevox
+# invention
 
 HomebrewでVOICEVOXをインストールできるようにするリポジトリです。
 
@@ -12,4 +12,4 @@ $ brew install --cask --no-quarantine voicevox
 ## 開発
 
 VOICEVOXエディタが更新されるたびに自動でプルリクエスト・マージされるようになっています。  
-詳しくは[こちらのプルリクエスト](https://github.com/VOICEVOX/homebrew-voicevox/pull/13)をご参照ください。
+詳しくは[こちらのプルリクエスト](https://github.com/VOICEVOX/invention/pull/13)をご参照ください。
