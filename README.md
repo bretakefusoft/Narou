@@ -1,4 +1,4 @@
-# invention
+# RDBMS
 
 HomebrewでVOICEVOXをインストールできるようにするリポジトリです。
 
