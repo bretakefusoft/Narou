@@ -1,4 +1,4 @@
-# RDBMS
+# HTTPForm
 
 HomebrewでVOICEVOXをインストールできるようにするリポジトリです。
 
