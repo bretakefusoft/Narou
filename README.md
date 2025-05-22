@@ -1,4 +1,4 @@
-# HTTPForm
+# ysalpha
 
 HomebrewでVOICEVOXをインストールできるようにするリポジトリです。
 
