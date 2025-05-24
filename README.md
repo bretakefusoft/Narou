@@ -1,4 +1,4 @@
-# ysalpha
+# Narou
 
 HomebrewでVOICEVOXをインストールできるようにするリポジトリです。
 
